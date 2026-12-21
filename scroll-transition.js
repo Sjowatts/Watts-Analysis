@@ -29,7 +29,7 @@
   // The sections paint solid black over anything behind them; let the backdrop show through while it runs.
   // (Cards and tiles keep their own fills, so text still sits on opaque surfaces where the design wants them.)
   var seeThrough = document.createElement("style");
-  seeThrough.textContent = "main > section:not(.project-cta){background:transparent}";
+  seeThrough.textContent = "main > section:not(.project-cta):not(.content-panel){background:transparent}";
 
   var gl;
   var disabled = false;

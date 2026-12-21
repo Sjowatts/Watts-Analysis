@@ -1471,3 +1471,33 @@ main > section:first-of-type > :is(.premium-aside, .page-hero-aside, .summary-ca
     animation: none !important;
   }
 }
+
+/* ---------- portfolio artwork ---------- */
+/* logos sit whole on a dark ground instead of being cropped to fill the tile */
+.project-card img.logo-fit {
+  object-fit: contain;
+  padding: 28px 44px;
+  background: radial-gradient(120% 120% at 50% 0%, #2f2f33 0%, var(--surface) 70%);
+}
+
+/* a pitch or court drawing for projects with no photo of their own */
+.project-card img.cover-art {
+  object-fit: cover;
+}
+
+main > section.project-cover {
+  background: transparent;
+}
+
+main > section.project-cover img {
+  display: block;
+  width: 100%;
+  height: clamp(180px, 28vw, 320px);
+  object-fit: cover;
+  border-radius: var(--radius-tile);
+}
+
+/* the PSA mark is dark navy: give it a light ground so it reads */
+.project-card img.logo-light {
+  background: linear-gradient(180deg, #f5f5f7 0%, #d2d2d7 100%);
+}
