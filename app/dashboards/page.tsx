@@ -23,7 +23,8 @@ export default function DashboardsPage() {
           </>
         }
       >
-        A visual summary of the sports, environments, results and tools behind my analysis work.
+        A visual summary of the sports, environments, results and tools behind
+        my analysis work.
       </PageIntro>
       <Dashboards />
     </>
