@@ -374,8 +374,8 @@
   width: 60vmax;
   height: 60vmax;
   border-radius: 50%;
-  filter: blur(120px);
-  opacity: 0.22;
+  filter: blur(100px);
+  opacity: 0.42;
   animation: aurora-drift 28s ease-in-out infinite alternate;
 }
 .aurora::before {
@@ -387,7 +387,7 @@
   bottom: -30vmax;
   right: -20vmax;
   background: radial-gradient(circle, #bf5af2, transparent 65%);
-  opacity: 0.14;
+  opacity: 0.3;
   animation-duration: 36s;
   animation-direction: alternate-reverse;
 }
@@ -438,7 +438,7 @@
   transition: opacity 0.3s;
   background: radial-gradient(
     420px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(41, 151, 255, 0.13),
+    rgba(41, 151, 255, 0.22),
     transparent 60%
   );
 }
@@ -456,7 +456,7 @@
   padding: 1px;
   background: radial-gradient(
     260px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(125, 211, 252, 0.6),
+    rgba(125, 211, 252, 0.85),
     transparent 70%
   );
   mask:
