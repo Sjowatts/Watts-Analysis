@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 
 import "./globals.css"
+import { PointerGlow, ScrollProgress } from "@/components/site/effects"
 import { Footer } from "@/components/site/footer"
 import { Header } from "@/components/site/header"
 import { cn } from "@/lib/utils"
@@ -52,6 +53,9 @@ export default function RootLayout({
         >
           Skip to content
         </a>
+        <div className="aurora" aria-hidden="true" />
+        <ScrollProgress />
+        <PointerGlow />
         <Header />
         <main
           id="main"

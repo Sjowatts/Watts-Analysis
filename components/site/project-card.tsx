@@ -13,6 +13,7 @@ export function ProjectCard({
   const isCover = project.image.endsWith(".svg")
   return (
     <Link
+      data-spot=""
       href={`/portfolio/${project.slug}/`}
       className={cn(
         "group relative flex h-full flex-col overflow-hidden rounded-[28px] border border-white/[0.08] bg-[#1d1d1f] transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-white/20",

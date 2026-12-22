@@ -2,6 +2,7 @@
 
 import Link from "next/link"
 import { usePathname } from "next/navigation"
+import { motion } from "motion/react"
 import { useEffect, useState } from "react"
 import { Badge } from "@/components/ui/badge"
 import { NAV } from "@/lib/site"
@@ -54,13 +55,20 @@ export function Header() {
               href={item.href}
               aria-current={isActive(item.href) ? "page" : undefined}
               className={cn(
-                "rounded-full px-3.5 py-1.5 text-sm transition-colors",
+                "relative rounded-full px-3.5 py-1.5 text-sm transition-colors",
                 isActive(item.href)
-                  ? "bg-white/10 text-white"
+                  ? "text-white"
                   : "text-[#a1a1a6] hover:text-white"
               )}
             >
-              {item.label}
+              {isActive(item.href) ? (
+                <motion.span
+                  layoutId="nav-pill"
+                  className="absolute inset-0 rounded-full bg-white/10"
+                  transition={{ type: "spring", stiffness: 380, damping: 32 }}
+                />
+              ) : null}
+              <span className="relative">{item.label}</span>
             </Link>
           ))}
         </nav>
